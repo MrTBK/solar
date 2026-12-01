@@ -15,8 +15,8 @@ export const SOCIAL_DATA = {
   },
   linkedin: {
     name: 'LinkedIn',
-    url: 'https://www.linkedin.com/in/mohamed-aziz-tabakh-7b4674234',
-    handle: 'mohamed-aziz-tabakh',
+    url: 'https://www.linkedin.com/in/aziz-tabakh',
+    handle: 'aziz-tabakh',
     icon: 'linkedin'
   },
   email: {

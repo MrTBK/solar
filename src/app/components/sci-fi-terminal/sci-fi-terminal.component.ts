@@ -281,7 +281,7 @@ Experience: Coficab Group (Automotive Wiring Workflow & Analytics)`, 'output');
         this.addLine(`COMMS FREQUENCIES:
 • Email: medaziz.tabakh@gmail.com
 • GitHub: https://github.com/MrTBK
-• LinkedIn: https://linkedin.com/in/mohamed-aziz-tabakh
+• LinkedIn: https://www.linkedin.com/in/aziz-tabakh
 • Location: Tunis, Tunisia (UTC+1)`, 'output');
         break;
 
