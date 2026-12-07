@@ -1,59 +1,41 @@
 # SolarCore
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.1.3.
+Interactive 3D solar-system developer portfolio for Mohamed Aziz Tabakh, deployed at [mrtbk.github.io/solar](https://mrtbk.github.io/solar/).
 
-## Development server
+## Features and modules
 
-To start a local development server, run:
+- `CanvasSceneComponent` renders the Three.js orbital scene and interactive planetary navigation.
+- `HudNavComponent`, `PilotHudComponent`, `RadarMiniMapComponent`, and `OrreryControlsComponent` handle navigation with camera presets and scene controls.
+- `CinematicIntroComponent` and `TourPlayerComponent` provide guided walkthroughs of the portfolio.
+- `SciFiTerminalComponent` and `MissionDossierExportComponent` offer keyboard command navigation and portfolio summary export.
+- View modals cover projects, skills, experience, education, competitions, plus a contact modal (`ContactModalComponent` and `BlackHoleContactComponent`).
 
-```bash
-ng serve
-```
+## Tech stack
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Angular 22 (`@angular/core`, standalone components, `@angular/router`)
+- TypeScript 6
+- Three.js (`0.186.1`)
+- Tailwind CSS v4
+- Vitest (`ng test`)
 
-## Code scaffolding
+## Local development
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+Requires Node.js 22 or newer.
 
 ```bash
-ng build
+npm install
+npm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Open `http://localhost:4200/` in a browser.
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## Build and tests
 
 ```bash
-ng test
+npm run build
+npm run test:ci
 ```
 
-## Running end-to-end tests
+## Deployment
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Pushes to `master` trigger `.github/workflows/deploy.yml`, which builds with `--base-href /solar/` and publishes `dist/solar-core/browser` to GitHub Pages.
